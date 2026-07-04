@@ -79,6 +79,16 @@ proxy-groups:
       - Proxy Group 4
       - Proxy Group 5
       - DIRECT
+  - name: Google
+    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Google.webp
+    type: select
+    proxies:
+      - Proxy Group 1
+      - Proxy Group 2
+      - Proxy Group 3
+      - Proxy Group 4
+      - Proxy Group 5
+      - DIRECT
   - name: GitHub
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/GitHub.webp
     type: select
@@ -296,11 +306,11 @@ rules:
   - RULE-SET,Steam,Steam
   - RULE-SET,Xbox,Xbox
   - RULE-SET,Spotify,Spotify
+  - RULE-SET,Google,Google
   - RULE-SET,OneDrive,OneDrive
   - RULE-SET,GitHub,GitHub
   - RULE-SET,Apple-CN,DIRECT
   - RULE-SET,Apple,Final
-  - RULE-SET,Google,Final
   - RULE-SET,Microsoft,Final
   - RULE-SET,Tencent,DIRECT
   - GEOIP,LAN,DIRECT
