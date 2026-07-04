@@ -79,6 +79,16 @@ proxy-groups:
       - Proxy Group 4
       - Proxy Group 5
       - DIRECT
+  - name: Google
+    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Google.webp
+    type: select
+    proxies:
+      - Proxy Group 1
+      - Proxy Group 2
+      - Proxy Group 3
+      - Proxy Group 4
+      - Proxy Group 5
+      - DIRECT
   - name: GitHub
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/GitHub.webp
     type: select
@@ -91,16 +101,6 @@ proxy-groups:
       - DIRECT
   - name: Unity
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Unity.png
-    type: select
-    proxies:
-      - Proxy Group 1
-      - Proxy Group 2
-      - Proxy Group 3
-      - Proxy Group 4
-      - Proxy Group 5
-      - DIRECT
-  - name: Google
-    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Google.webp
     type: select
     proxies:
       - Proxy Group 1
