@@ -9,16 +9,6 @@ proxy-groups:
       - Proxy Group 3
       - Proxy Group 4
       - Proxy Group 5
-  - name: YouTube
-    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/YouTube.webp
-    type: select
-    proxies:
-      - Proxy Group 1
-      - Proxy Group 2
-      - Proxy Group 3
-      - Proxy Group 4
-      - Proxy Group 5
-      - DIRECT
   - name: Bahamut
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Bahamut.webp
     type: select
@@ -49,16 +39,6 @@ proxy-groups:
       - Proxy Group 4
       - Proxy Group 5
       - DIRECT
-  - name: Spotify
-    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Spotify.webp
-    type: select
-    proxies:
-      - Proxy Group 1
-      - Proxy Group 2
-      - Proxy Group 3
-      - Proxy Group 4
-      - Proxy Group 5
-      - DIRECT
   - name: PayPal
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/PayPal.webp
     type: select
@@ -71,16 +51,6 @@ proxy-groups:
       - Proxy Group 5
   - name: OneDrive
     icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/OneDrive.webp
-    type: select
-    proxies:
-      - Proxy Group 1
-      - Proxy Group 2
-      - Proxy Group 3
-      - Proxy Group 4
-      - Proxy Group 5
-      - DIRECT
-  - name: Google
-    icon: https://cdn.jsdelivr.net/gh/beneswc/Resources@main/Images/Icon/App_Store/Google.webp
     type: select
     proxies:
       - Proxy Group 1
@@ -173,20 +143,20 @@ proxy-groups:
     icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Hong_Kong.png
     type: select
     proxies:
-  - name: Taiwan
-    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Taiwan.png
-    type: select
-    proxies:
-  - name: Singapore
-    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Singapore.png
+  - name: United States
+    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/United_States.png
     type: select
     proxies:
   - name: Japan
     icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Japan.png
     type: select
     proxies:
-  - name: United States
-    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/United_States.png
+  - name: Singapore
+    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Singapore.png
+    type: select
+    proxies:
+  - name: Taiwan
+    icon: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/icon/qure/color/Taiwan.png
     type: select
     proxies:
 rule-providers:
@@ -301,11 +271,9 @@ rules:
   - RULE-SET,PayPal,PayPal
   - RULE-SET,Unity,Unity
   - RULE-SET,BiliBili,BiliBili
-  - RULE-SET,YouTube,YouTube
   - RULE-SET,Bahamut,Bahamut
   - RULE-SET,Steam,Steam
   - RULE-SET,Xbox,Xbox
-  - RULE-SET,Spotify,Spotify
   - RULE-SET,Google,Google
   - RULE-SET,OneDrive,OneDrive
   - RULE-SET,GitHub,GitHub
