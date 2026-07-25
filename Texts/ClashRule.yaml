@@ -199,7 +199,7 @@ rule-providers:
     type: http
     behavior: classical
     url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/classical/google@cn.yaml
-    interval: 86400    
+    interval: 86400
   BiliBili:
     type: http
     behavior: classical
