@@ -274,9 +274,9 @@ rules:
   - RULE-SET,Bahamut,Bahamut
   - RULE-SET,Steam,Steam
   - RULE-SET,Xbox,Xbox
-  - RULE-SET,Google,Google
   - RULE-SET,OneDrive,OneDrive
   - RULE-SET,GitHub,GitHub
+  - RULE-SET,Google,Final
   - RULE-SET,Apple-CN,DIRECT
   - RULE-SET,Apple,Final
   - RULE-SET,Microsoft,Final
