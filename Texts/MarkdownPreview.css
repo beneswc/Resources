@@ -1,0 +1,3 @@
+:not(pre) > code {
+  color: #DBD96F !important;
+}
